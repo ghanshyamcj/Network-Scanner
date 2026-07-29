@@ -1,0 +1,3 @@
+# NetScan has no runtime dependencies - it only uses the Python standard library.
+# The dependency below is only needed to run the test suite.
+pytest>=7.0
